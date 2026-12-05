@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="엔코어텍과 기술 연동, 공동 연구개발, 시스템 통합 등 새로운 사업 협력을 제안해 주세요.">
+  <meta name="description" content="엔코어기술과 기술 연동, 공동 연구개발, 시스템 통합 등 새로운 사업 협력을 제안해 주세요.">
   <meta name="theme-color" content="#081526">
-  <title>사업제휴 | 엔코어텍</title>
+  <title>사업제휴 | 엔코어기술</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="partnership.css">
   <script src="script.js" defer></script>
@@ -15,8 +15,8 @@
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html#home" aria-label="엔코어텍 홈">
-        <img class="brand-logo" src="image/logo.png" alt="NCORETEC 엔코어텍">
+      <a class="brand" href="index.html#home" aria-label="엔코어기술 홈">
+        <img class="brand-logo" src="image/logo.png" alt="NCORETEC 엔코어기술">
       </a>
       <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primary-nav">
         <span></span>
@@ -54,8 +54,8 @@
               <button class="submenu-toggle" type="button" aria-label="커뮤니티 하위 메뉴 열기" aria-expanded="false" aria-controls="community-submenu"><span aria-hidden="true">⌄</span></button>
             </div>
             <ul class="nav-submenu" id="community-submenu">
-              <li><a href="index.html#notices">공지사항</a></li>
-              <li><a href="index.html#events">이벤트</a></li>
+              <li><a href="notice.html">공지사항</a></li>
+              <li><a href="event.html">이벤트</a></li>
             </ul>
           </li>
           <li class="nav-item nav-contact">
@@ -65,8 +65,7 @@
             </div>
             <ul class="nav-submenu" id="support-submenu">
               <li><a href="index.html#downloads">자료실</a></li>
-              <li><a href="index.html#inquiry">문의하기</a></li>
-              <li><a href="index.html#location">오시는 길</a></li>
+              <li><a href="contact.html">문의하기</a></li>
             </ul>
           </li>
         </ul>
@@ -75,12 +74,19 @@
   </header>
 
   <main class="partnership-page" id="main">
-    <section class="partnership-hero" aria-labelledby="partnership-title">
+    <section class="partnership-hero breadcrumb-hero" aria-labelledby="partnership-title">
+      <nav class="breadcrumb container" aria-label="현재 위치">
+        <ol class="breadcrumb-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">기업소개</a></li>
+          <li aria-current="page">사업제휴</li>
+        </ol>
+      </nav>
       <div class="container partnership-hero-inner">
         <div class="partnership-hero-copy">
           <p class="partnership-eyebrow">PARTNERSHIP</p>
           <h1 id="partnership-title">기술과 가치를 잇는 스마트한 파트너십,<br><span>함께 더 큰 미래를 만들어 갑니다.</span></h1>
-          <p>기술 연동부터 공동 연구개발, 시스템 통합까지 엔코어텍과 함께 새로운 사업 기회를 만들어 보세요.</p>
+          <p>기술 연동부터 공동 연구개발, 시스템 통합까지 엔코어기술과 함께 새로운 사업 기회를 만들어 보세요.</p>
         </div>
         <div class="partnership-hero-index" aria-hidden="true">
           <span>CONNECT</span>
@@ -166,25 +172,25 @@
             <p class="partnership-eyebrow">PARTNERSHIP CONTACT</p>
             <h2 id="contact-title">함께 새로운 기회를 만들어 갑니다.</h2>
           </div>
-          <p>엔코어텍과 기술 협력 및 사업 제휴를 희망하신다면 아래 연락처를 통해 문의해 주세요. 다양한 분야의 협력 제안을 기다리고 있습니다.</p>
+          <p>제휴 및 협력 관련 문의는 아래 연락처로 문의해 주시기 바랍니다.</p>
         </div>
 
         <div class="partnership-contact-panel">
           <div class="partnership-contact-department">
-            <span>CONTACT</span>
-            <h3>사업제휴 담당자</h3>
+            <span>PARTNERSHIP</span>
+            <h3>이메일 문의</h3>
           </div>
           <dl class="partnership-contact-list">
             <div>
               <dt>이메일</dt>
               <dd>
-                <span class="partnership-contact-value" data-contact-type="email" data-contact-value="">추후 입력 예정</span>
+                <a class="partnership-contact-value" href="mailto:ncoretec@ncoretec.com">ncoretec@ncoretec.com</a>
               </dd>
             </div>
             <div>
-              <dt>전화번호</dt>
+              <dt>전화 문의</dt>
               <dd>
-                <span class="partnership-contact-value" data-contact-type="phone" data-contact-value="">추후 입력 예정</span>
+                <span class="partnership-contact-value">+82 10-5231-6863</span>
               </dd>
             </div>
           </dl>
@@ -195,12 +201,21 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand footer-brand" href="index.html#home">
-        <span class="brand-mark" aria-hidden="true">N</span>
-        <span class="brand-name">NCORETEC</span>
-      </a>
-      <p>기술과 현장을 연결하는 파트너, 엔코어텍</p>
-      <span class="copyright">© <span id="current-year"></span> NCORETEC. All rights reserved.</span>
+      <div class="footer-brand-group">
+        <a class="brand footer-brand" href="index.html#home">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span class="brand-name">NCORETEC</span>
+        </a>
+        <p>기술과 현장을 연결하는 파트너, 엔코어기술</p>
+      </div>
+      <div class="footer-company-details">
+        <p class="footer-company-heading"><strong>(주)엔코어기술</strong><span>사업자등록번호 833-87-03577</span></p>
+        <address>경기도 김포시 김포한강8로 410, 5층 503-1268호 (구래동)</address>
+        <address lang="en">503-1268-ho, 5F, 410 Gimpohangang 8-ro, Gimpo-si, Gyeonggi-do, 10071, Republic of Korea</address>
+        <p class="footer-email"><span>이메일</span><a href="mailto:ncoretec@ncoretec.com">ncoretec@ncoretec.com</a></p>
+        <p class="footer-phone"><span>전화</span><span>+82 10-5231-6863</span></p>
+      </div>
+      <span class="copyright">© 2026 NCORETEC. All rights reserved.</span>
     </div>
   </footer>
 </body>

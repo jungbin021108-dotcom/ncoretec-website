@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="엔코어텍 대표이사의 인사말을 전합니다.">
+  <meta name="description" content="엔코어기술 대표이사의 인사말을 전합니다.">
   <meta name="theme-color" content="#081526">
-  <title>인사말 | 엔코어텍</title>
+  <title>인사말 | 엔코어기술</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -13,8 +13,8 @@
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html#home" aria-label="엔코어텍 홈">
-        <img class="brand-logo" src="image/logo.png" alt="NCORETEC 엔코어텍">
+      <a class="brand" href="index.html#home" aria-label="엔코어기술 홈">
+        <img class="brand-logo" src="image/logo.png" alt="NCORETEC 엔코어기술">
       </a>
       <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primary-nav">
         <span></span>
@@ -52,8 +52,8 @@
               <button class="submenu-toggle" type="button" aria-label="커뮤니티 하위 메뉴 열기" aria-expanded="false" aria-controls="community-submenu"><span aria-hidden="true">⌄</span></button>
             </div>
             <ul class="nav-submenu" id="community-submenu">
-              <li><a href="index.html#notices">공지사항</a></li>
-              <li><a href="index.html#events">이벤트</a></li>
+              <li><a href="notice.html">공지사항</a></li>
+              <li><a href="event.html">이벤트</a></li>
             </ul>
           </li>
           <li class="nav-item nav-contact">
@@ -63,8 +63,7 @@
             </div>
             <ul class="nav-submenu" id="support-submenu">
               <li><a href="index.html#downloads">자료실</a></li>
-              <li><a href="index.html#inquiry">문의하기</a></li>
-              <li><a href="index.html#location">오시는 길</a></li>
+              <li><a href="contact.html">문의하기</a></li>
             </ul>
           </li>
         </ul>
@@ -73,7 +72,14 @@
   </header>
 
   <main class="greeting-page" id="main">
-    <section class="greeting-hero" aria-labelledby="greeting-title">
+    <section class="greeting-hero breadcrumb-hero" aria-labelledby="greeting-title">
+      <nav class="breadcrumb container" aria-label="현재 위치">
+        <ol class="breadcrumb-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">기업소개</a></li>
+          <li aria-current="page">인사말</li>
+        </ol>
+      </nav>
       <div class="container greeting-hero-inner">
         <p class="greeting-eyebrow">CEO MESSAGE</p>
         <h1 id="greeting-title"><span>기술의 깊이를 더하고,</span><br>사람의 가치를 높이며,<br><span>Safe &amp; Connected World</span>를 만들어 가겠습니다.</h1>
@@ -98,12 +104,21 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand footer-brand" href="index.html#home">
-        <span class="brand-mark" aria-hidden="true">N</span>
-        <span class="brand-name">NCORETEC</span>
-      </a>
-      <p>기술과 현장을 연결하는 파트너, 엔코어텍</p>
-      <span class="copyright">© <span id="current-year"></span> NCORETEC. All rights reserved.</span>
+      <div class="footer-brand-group">
+        <a class="brand footer-brand" href="index.html#home">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span class="brand-name">NCORETEC</span>
+        </a>
+        <p>기술과 현장을 연결하는 파트너, 엔코어기술</p>
+      </div>
+      <div class="footer-company-details">
+        <p class="footer-company-heading"><strong>(주)엔코어기술</strong><span>사업자등록번호 833-87-03577</span></p>
+        <address>경기도 김포시 김포한강8로 410, 5층 503-1268호 (구래동)</address>
+        <address lang="en">503-1268-ho, 5F, 410 Gimpohangang 8-ro, Gimpo-si, Gyeonggi-do, 10071, Republic of Korea</address>
+        <p class="footer-email"><span>이메일</span><a href="mailto:ncoretec@ncoretec.com">ncoretec@ncoretec.com</a></p>
+        <p class="footer-phone"><span>전화</span><span>+82 10-5231-6863</span></p>
+      </div>
+      <span class="copyright">© 2026 NCORETEC. All rights reserved.</span>
     </div>
   </footer>
 </body>
